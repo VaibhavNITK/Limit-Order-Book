@@ -1,0 +1,17 @@
+[
+  {
+    "directory": "/Users/vaibhavagrawal/Quant projects/limit_order_book",
+    "command": "/usr/bin/clang++ -std=c++20 -Iinclude -c src/OrderBook.cpp -o build/OrderBook.o",
+    "file": "src/OrderBook.cpp"
+  },
+  {
+    "directory": "/Users/vaibhavagrawal/Quant projects/limit_order_book",
+    "command": "/usr/bin/clang++ -std=c++20 -Iinclude -c src/main.cpp -o build/main.o",
+    "file": "src/main.cpp"
+  },
+  {
+    "directory": "/Users/vaibhavagrawal/Quant projects/limit_order_book",
+    "command": "/usr/bin/clang++ -std=c++20 -Iinclude -c tests/test_order_book.cpp -o build/test_order_book.o",
+    "file": "tests/test_order_book.cpp"
+  }
+]
